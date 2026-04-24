@@ -55,7 +55,7 @@ const levels: Level[] = [
         map: [
             [1, 1, 1, 1, 1, 1, 1, 1],
             [1, 3, 2, 2, 2, 2, 3, 1],
-            [1, 2, 4, 5, 2, 4, 2, 1],
+            [1, 2, 4, 5, 4, 4, 2, 1],
             [1, 2, 2, 2, 4, 2, 2, 1],
             [1, 3, 2, 2, 2, 2, 3, 1],
             [1, 1, 1, 1, 1, 1, 1, 1]
@@ -78,9 +78,9 @@ const levels: Level[] = [
         map: [
             [1, 1, 1, 1, 1, 1, 1, 1, 1],
             [1, 3, 2, 2, 1, 2, 2, 3, 1],
-            [1, 2, 4, 2, 2, 2, 4, 2, 1],
+            [1, 2, 4, 2, 2, 2, 2, 2, 1],
             [1, 2, 2, 4, 5, 4, 2, 2, 1],
-            [1, 2, 4, 2, 2, 2, 4, 2, 1],
+            [1, 2, 4, 2, 2, 2, 2, 2, 1],
             [1, 3, 2, 2, 1, 2, 2, 3, 1],
             [1, 1, 1, 1, 1, 1, 1, 1, 1]
         ]
@@ -340,7 +340,7 @@ class SokobanGame {
     private checkWin(): boolean {
         for (let y = 0; y < this.map.length; y++) {
             for (let x = 0; x < this.map[y].length; x++) {
-                if (this.map[y][x] === TARGET || this.map[y][x] === BOX || this.map[y][x] === PLAYER_ON_TARGET) {
+                if (this.map[y][x] === TARGET || this.map[y][x] === BOX) {
                     return false;
                 }
             }
